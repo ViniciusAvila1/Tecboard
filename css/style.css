@@ -1,12 +1,22 @@
 * {
   margin: 0;
   padding: 0;
-  box-sizing: border-box;
 }
 
 body {
   background-color: #0e1014;
   color: #fff;
+}
+
+h1 {
+  font-size: 85px;
+  font-family: "Unbounded", sans-serif;
+  font-weight: bold;
+}
+
+p {
+  font-family: "Poppins", sans-serif;
+  font-size: 32px;
 }
 
 h1 span {
@@ -15,4 +25,7 @@ h1 span {
 
 a {
   color: #fff;
+  font-family: "Poppins", sans-serif;
+  font-size: 32px;
+  text-decoration: none;
 }
